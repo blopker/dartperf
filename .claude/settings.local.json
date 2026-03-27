@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dart analyze:*)",
+      "WebSearch",
+      "WebFetch(domain:blog.flutter.dev)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:dart.dev)",
+      "WebFetch(domain:amgres.com)"
+    ]
+  }
+}
